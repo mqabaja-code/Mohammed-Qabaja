@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #f1f5f9;
+}
+
+/* Custom Scrollbar for tabs */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+/* Animation for floating icons */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+.animate-float-delayed {
+  animation: float 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+/* Force black text color for all inputs, textareas and selects across the site */
+input, 
+textarea, 
+select,
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important; /* For some mobile browsers */
+}
+
+/* Ensure placeholder is visible but distinct */
+::placeholder {
+  color: #64748b !important; /* slate-500 */
+  opacity: 1 !important;
+}
